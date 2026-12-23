@@ -1,65 +1,92 @@
-# 👋 Hi, I’m Nicole Venegas
 
-Chilean creator based in Canada, building interactive French learning tools that combine language learning, UX, and AI-assisted development.
+# Hi, I'm Nicole Venegas
+
+### Exploring the intersection of creativity, technology and everyday life.
+
+Marketing & Communications · Creative Technology
+
+![Focus](https://img.shields.io/badge/Focus-Product%20Design-7952B3?style=flat-square)
+![UX](https://img.shields.io/badge/UX-Human%20Centred-865DC2?style=flat-square)
+![Development](https://img.shields.io/badge/Development-AI%20Assisted-6D28D9?style=flat-square)
+![Canada](https://img.shields.io/badge/Based%20in-Canada-69528E?style=flat-square)
+
+## About me
+
+I'm a marketing and communications professional with an
+interest in creative technology, learning experiences
+and human-centred design.
+
+My projects combine curiosity, research, visual storytelling
+and AI-assisted development to explore practical solutions
+to real-world challenges.
+
+## Selected projects
+
+### Little Creatures
+
+*Everyday routines, reimagined.*
+
+![Habit Design](https://img.shields.io/badge/Focus-Habit%20Design-7952B3?style=flat-square)
+![Gamification](https://img.shields.io/badge/Design-Gamification-865DC2?style=flat-square)
+![Pixel Art](https://img.shields.io/badge/Art-Pixel%20Art-6D28D9?style=flat-square)
+
+| Project | Description |
+|---|---|
+| **Penguin Care** | A customizable, pixel-art habit tracker for three daily activities. |
+| **FisioFox** | A gamified physiotherapy exercise tracker with morning and evening sessions. |
+
+### Learning Experiences
+
+*Making language learning more intentional.*
 
 ![Focus](https://img.shields.io/badge/Focus-French%20Learning-purple?style=flat-square)
 ![TCF Canada](https://img.shields.io/badge/TCF-Canada%20Prep-6D28D9?style=flat-square)
 
-## 🚀 Current project
+| Project | Description |
+|---|---|
+| **FrenchType** | An interactive French writing practice platform with structured exercises, progress tracking and AI-assisted feedback. |
+| **FrenchUp** | A B2+ French booster focused on vocabulary, sentence structure and writing strategies. |
+| **Sentence Builder** | Interactive exercises for developing stronger written expression. |
 
-### FrenchUp, B2+ Booster for TCF Canada
+### Digital Productivity
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+*Making everyday workflows simpler.*
 
-**FrenchUp** is an interactive single-page web app designed to support French learners preparing for **TCF Canada**.
+![Productivity](https://img.shields.io/badge/Focus-Productivity-7952B3?style=flat-square)
+![Automation](https://img.shields.io/badge/Workflow-Automation-6D28D9?style=flat-square)
 
-It helps learners strengthen written production through:
+Exploring digital tools for process optimization,
+information management and workflow automation.
 
-* ✍️ B1 to B2+ vocabulary upgrades
-* 🔗 Connector practice
-* 🧩 Sentence building
-* 🔁 Rewriting drills
-* 💬 Synonym practice
-* 📖 Reading and idea development
-* 🧠 Task 3 argument support
-* 🎯 Exam-oriented writing strategies
+## My approach
 
-## 👀 Areas of interest
+**Discover · Design · Prototype · Test · Refine · Document**
 
-* 🌍 Language learning technology
-* 🎨 UX for educational tools
-* 🧪 Interactive study resources
-* 🧭 Visual learning systems
-* 💻 Practical web apps
-* 🤖 AI-assisted development
-* 🔄 Product iteration
-* 📝 Exam preparation tools
+I enjoy the process of exploring an idea, bringing it
+to life, testing it and learning from each iteration.
 
-## 🌱 Currently learning
+## Tools & technologies
 
-* Front-end development
-* Git and GitHub workflows
-* Responsive interface design
-* JavaScript interactions
-* Project documentation
-* How to build and publish small web apps
+### Development & scripting
 
-## 💡 My approach
+![HTML5](https://img.shields.io/badge/HTML5-7952B3?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-7952B3?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-7952B3?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-7952B3?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7952B3?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-7952B3?style=flat-square&logo=github&logoColor=white)
 
-I build through iteration:
+### AI-assisted development
 
-**idea, prototype, test, improve, repeat**
+![Claude](https://img.shields.io/badge/Claude-865DC2?style=flat-square)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-865DC2?style=flat-square)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-865DC2?style=flat-square)
 
-I’m especially interested in turning real learner problems into tools that are simple to understand, easy to use, and directly connected to practical outcomes.
+### Design & multimedia
 
-## 📌 Featured project
+![Canva](https://img.shields.io/badge/Canva-69528E?style=flat-square&logo=canva&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-69528E?style=flat-square&logo=ffmpeg&logoColor=white)
 
-### FrenchUp
+---
 
-An interactive B2+ French booster for TCF Canada prep, focused on writing, vocabulary, connectors, sentence structure, and argument development.
-
-## 📫 Contact
-
-You can reach me at [nvenegas@gmail.com](mailto:nvenegas@gmail.com)
+*Always curious. Always building.*
