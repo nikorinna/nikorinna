@@ -44,7 +44,7 @@ to real-world challenges.
 
 | Project | Description |
 |---|---|
-| **FrenchType** | An interactive French writing practice platform with structured exercises, progress tracking and AI-assisted feedback. |
+| **Écris avec Lueur** | A French writing trainer for the TCF Canada, with a quick or a detailed correction and a small moth called Lueur. Designed with AI assistance. Free for personal, non-commercial use. |
 | **FrenchUp** | A B2+ French booster focused on vocabulary, sentence structure and writing strategies. |
 | **Sentence Builder** | Interactive exercises for developing stronger written expression. |
 
