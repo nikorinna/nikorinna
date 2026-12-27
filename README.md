@@ -1,4 +1,9 @@
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header.svg" alt="Nicole Venegas. Good things start with a small problem.">
+</picture>
+
 # Hi, I'm Nicole Venegas
 
 ### Exploring the intersection of creativity, technology and everyday life.
@@ -22,7 +27,7 @@ to real-world challenges.
 
 ## Selected projects
 
-### Little Creatures
+### <img src="./assets/creatures.svg" width="28" align="absmiddle" alt=""> Little Creatures
 
 *Everyday routines, reimagined.*
 
@@ -32,10 +37,10 @@ to real-world challenges.
 
 | Project | Description |
 |---|---|
-| **Penguin Care** | A customizable, pixel-art habit tracker for three daily activities. |
+| **[Penguin Care](https://github.com/nikorinna/penguin-care)** | A customizable, pixel-art habit tracker for three daily activities. |
 | **FisioFox** | A gamified physiotherapy exercise tracker with morning and evening sessions. |
 
-### Learning Experiences
+### <img src="./assets/learning.svg" width="28" align="absmiddle" alt=""> Learning Experiences
 
 *Making language learning more intentional.*
 
@@ -48,7 +53,7 @@ to real-world challenges.
 | **FrenchUp** | A B2+ French booster focused on vocabulary, sentence structure and writing strategies. |
 | **Sentence Builder** | Interactive exercises for developing stronger written expression. |
 
-### Digital Productivity
+### <img src="./assets/productivity.svg" width="28" align="absmiddle" alt=""> Digital Productivity
 
 *Making everyday workflows simpler.*
 
@@ -60,32 +65,38 @@ information management and workflow automation.
 
 ## My approach
 
-**Discover · Design · Prototype · Test · Refine · Document**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/approach-dark.svg">
+  <img src="./assets/approach.svg" alt="Discover, design, prototype, test, refine, document">
+</picture>
 
 I enjoy the process of exploring an idea, bringing it
 to life, testing it and learning from each iteration.
 
 ## Tools & technologies
 
-### Development & scripting
+### AI-assisted development
+
+![Claude](https://img.shields.io/badge/Claude-865DC2?style=flat-square)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-865DC2?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-865DC2?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-865DC2?style=flat-square)
+
+### Languages in my projects
+
+I shape the idea, the design and the testing. The code is written with AI assistance.
 
 ![HTML5](https://img.shields.io/badge/HTML5-7952B3?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-7952B3?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-7952B3?style=flat-square&logo=javascript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-7952B3?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-7952B3?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-7952B3?style=flat-square&logo=github&logoColor=white)
 
-### AI-assisted development
-
-![Claude](https://img.shields.io/badge/Claude-865DC2?style=flat-square)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-865DC2?style=flat-square)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-865DC2?style=flat-square)
-
-### Design & multimedia
+### Design & publishing
 
 ![Canva](https://img.shields.io/badge/Canva-69528E?style=flat-square&logo=canva&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-69528E?style=flat-square&logo=ffmpeg&logoColor=white)
+![Git](https://img.shields.io/badge/Git-69528E?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-69528E?style=flat-square&logo=github&logoColor=white)
 
 ---
 
