@@ -4,7 +4,7 @@
   <img src="./assets/header.svg" alt="Nicole Venegas. Good things start with a small problem.">
 </picture>
 
-# Hi, I'm Nicole Venegas
+# Hi, I'm Nicole
 
 ### Exploring the intersection of creativity, technology and everyday life.
 
