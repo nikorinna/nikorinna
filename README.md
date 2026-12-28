@@ -63,15 +63,15 @@ to real-world challenges.
 Exploring digital tools for process optimization,
 information management and workflow automation.
 
-## My approach
+## How I think and build
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/approach-dark.svg">
-  <img src="./assets/approach.svg" alt="Discover, design, prototype, test, refine, document">
+  <img src="./assets/approach.svg" alt="Question, explore, experiment, test and decide. What I learn stays and leads to a new question.">
 </picture>
 
-I enjoy the process of exploring an idea, bringing it
-to life, testing it and learning from each iteration.
+I start with a question, learn by making and testing,
+and carry what I discover into the next project.
 
 ## Tools & technologies
 
