@@ -18,8 +18,8 @@ Marketing & Communications · Creative Technology
 ## About me
 
 I'm a marketing and communications professional with an
-interest in creative technology, learning experiences
-and human-centred design.
+interest in creative technology, 3D experiments,
+learning experiences and human-centred design.
 
 My projects combine curiosity, research, visual storytelling
 and AI-assisted development to explore practical solutions
@@ -52,6 +52,17 @@ to real-world challenges.
 | **[Écris avec Lueur](https://github.com/nikorinna/ecris-avec-lueur)** | A French writing trainer for the TCF Canada, with a quick or a detailed correction and a small moth called Lueur. Designed with AI assistance. Free for personal, non-commercial use. |
 | **FrenchUp** | A B2+ French booster focused on vocabulary, sentence structure and writing strategies. |
 | **Sentence Builder** | Interactive exercises for developing stronger written expression. |
+
+### <img src="./assets/experiments.svg" width="28" align="absmiddle" alt=""> Creative Technology · 3D Experiments
+
+*What makes a 3D scene feel real?*
+
+![Focus](https://img.shields.io/badge/Focus-Art%20Direction-7952B3?style=flat-square)
+![3D](https://img.shields.io/badge/3D-Three.js-6D28D9?style=flat-square)
+
+| Project | Description |
+|---|---|
+| **[La Esmeralda](https://github.com/nikorinna/esmeralda-3d)** | A 30-second film of a tall ship at sunset. My concept, research and art direction, with iterative testing and AI-assisted development with Claude. [Read the case study](https://nikorinna.github.io/esmeralda.html). |
 
 ### <img src="./assets/productivity.svg" width="28" align="absmiddle" alt=""> Digital Productivity
 
@@ -90,12 +101,17 @@ I shape the idea, the design and the testing. The code is written with AI assist
 ![CSS3](https://img.shields.io/badge/CSS3-7952B3?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-7952B3?style=flat-square&logo=javascript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-7952B3?style=flat-square&logo=python&logoColor=white)
+![GLSL shaders](https://img.shields.io/badge/GLSL%20shaders-7952B3?style=flat-square)
+
+### Libraries & tools
+
+![Three.js](https://img.shields.io/badge/Three.js-69528E?style=flat-square&logo=threedotjs&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-69528E?style=flat-square&logo=ffmpeg&logoColor=white)
+![Git](https://img.shields.io/badge/Git-69528E?style=flat-square&logo=git&logoColor=white)
 
 ### Design & publishing
 
 ![Canva](https://img.shields.io/badge/Canva-69528E?style=flat-square&logo=canva&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-69528E?style=flat-square&logo=ffmpeg&logoColor=white)
-![Git](https://img.shields.io/badge/Git-69528E?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-69528E?style=flat-square&logo=github&logoColor=white)
 
 ---
