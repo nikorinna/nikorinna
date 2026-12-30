@@ -64,6 +64,7 @@ to real-world challenges.
 |---|---|
 | **[Port Credit](https://github.com/nikorinna/port-credit-3d)** | A 54-second 3D film of a real waterfront. I led the creative direction, reference photography and visual review, and refined the camera, water and bridge through AI-assisted development. [Watch the film and see how it was made](https://nikorinna.github.io/port-credit-3d/). |
 | **[La Esmeralda](https://github.com/nikorinna/esmeralda-3d)** | A 30-second film of a tall ship at sunset. My concept, research and art direction, with iterative testing and AI-assisted development with Claude. [Read the case study](https://nikorinna.github.io/esmeralda.html). |
+| **Image to video** | A four-second character animation made with Google Flow from two illustrated poses. A first test, reviewed frame by frame to plan the next one. |
 
 ### <img src="./assets/productivity.svg" width="28" align="absmiddle" alt=""> Digital Productivity
 
@@ -97,6 +98,10 @@ I use large language models (LLMs) for research, creative planning, coding assis
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-865DC2?style=flat-square)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-865DC2?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-865DC2?style=flat-square)
+
+### AI video
+
+![Google Flow](https://img.shields.io/badge/Google%20Flow-865DC2?style=flat-square)
 
 ### Languages in my projects
 
