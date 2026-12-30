@@ -62,6 +62,7 @@ to real-world challenges.
 
 | Project | Description |
 |---|---|
+| **Port Credit** | A 54-second procedural 3D waterfront film. I directed the camera, reference photography and visual refinements in an AI-assisted Three.js workflow. Portfolio case study in preparation. |
 | **[La Esmeralda](https://github.com/nikorinna/esmeralda-3d)** | A 30-second film of a tall ship at sunset. My concept, research and art direction, with iterative testing and AI-assisted development with Claude. [Read the case study](https://nikorinna.github.io/esmeralda.html). |
 
 ### <img src="./assets/productivity.svg" width="28" align="absmiddle" alt=""> Digital Productivity
@@ -86,6 +87,10 @@ and carry what I discover into the next project.
 
 ## Tools & technologies
 
+### AI and language models
+
+I use large language models (LLMs) for research, creative planning, coding assistance and review. I also work with multimodal AI to compare visual references and refine design decisions. I validate outputs through iterative testing and visual review.
+
 ### AI-assisted development
 
 ![Claude](https://img.shields.io/badge/Claude-865DC2?style=flat-square)
@@ -104,6 +109,8 @@ I shape the idea, the design and the testing. The code is written with AI assist
 ![GLSL shaders](https://img.shields.io/badge/GLSL%20shaders-7952B3?style=flat-square)
 
 ### Libraries & tools
+
+![Node.js](https://img.shields.io/badge/Node.js-69528E?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ![Three.js](https://img.shields.io/badge/Three.js-69528E?style=flat-square&logo=threedotjs&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-69528E?style=flat-square&logo=ffmpeg&logoColor=white)
