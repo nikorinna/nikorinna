@@ -97,7 +97,6 @@ I use large language models (LLMs) for research, creative planning, coding assis
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-865DC2?style=flat-square)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-865DC2?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-865DC2?style=flat-square)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-865DC2?style=flat-square)
 
 ### Languages in my projects
 
