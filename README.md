@@ -62,7 +62,7 @@ to real-world challenges.
 
 | Project | Description |
 |---|---|
-| **Port Credit** | A 54-second procedural 3D waterfront film. I directed the camera, reference photography and visual refinements in an AI-assisted Three.js workflow. Portfolio case study in preparation. |
+| **[Port Credit](https://github.com/nikorinna/port-credit-3d)** | A 54-second 3D film of a real waterfront. I led the creative direction, reference photography and visual review, and refined the camera, water and bridge through AI-assisted development. [Watch the film and see how it was made](https://nikorinna.github.io/port-credit-3d/). |
 | **[La Esmeralda](https://github.com/nikorinna/esmeralda-3d)** | A 30-second film of a tall ship at sunset. My concept, research and art direction, with iterative testing and AI-assisted development with Claude. [Read the case study](https://nikorinna.github.io/esmeralda.html). |
 
 ### <img src="./assets/productivity.svg" width="28" align="absmiddle" alt=""> Digital Productivity
@@ -94,6 +94,7 @@ I use large language models (LLMs) for research, creative planning, coding assis
 ### AI-assisted development
 
 ![Claude](https://img.shields.io/badge/Claude-865DC2?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-865DC2?style=flat-square)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-865DC2?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-865DC2?style=flat-square)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-865DC2?style=flat-square)
